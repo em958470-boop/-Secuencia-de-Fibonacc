@@ -1,0 +1,74 @@
+Python 3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> def fibonacci(n: int):
+...     """Genera la secuencia de Fibonacci con n términos"""
+...     if n <= 0:
+...         return []
+...     if n == 1:
+...         return [0]
+...     seq = [0, 1]
+...     while len(seq) < n:
+...         seq.append(seq[-1] + seq[-2])
+...     return seq
+...
+... # Programa principal
+... n = int(input("¿Cuántos términos de la secuencia de Fibonacci quieres ver?: "))
+...
+... serie = fibonacci(n)
+... print(f"Los primeros {n} términos de Fibonacci son:")
+... print(serie)
+...
+¿Cuántos términos de la secuencia de Fibonacci quieres ver?: 5
+Los primeros 5 términos de Fibonacci son:
+[0, 1, 1, 2, 3]
+>>> 20
+20
+>>>
+>>> def fibonacci(n: int):
+...     """Genera la secuencia de Fibonacci con n términos"""
+...     if n <= 0:
+...         return []
+...     if n == 1:
+...         return [0]
+...     seq = [0, 1]
+...     while len(seq) < n:
+...         seq.append(seq[-1] + seq[-2])
+...     return seq
+...
+... # Programa principal
+... n = int(input("¿Cuántos términos de la secuencia de Fibonacci quieres ver?: "))
+...
+... serie = fibonacci(n)
+... print(f"Los primeros {n} términos de Fibonacci son:")
+... print(serie)
+...
+¿Cuántos términos de la secuencia de Fibonacci quieres ver?:
+Traceback (most recent call last):
+  File "<python-input-3>", line 13, in <module>
+    n = int(input("¿Cuántos términos de la secuencia de Fibonacci quieres ver?: "))
+        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+>>>
+>>> def fibonacci(n: int):
+...     """Genera la secuencia de Fibonacci con n términos"""
+...     if n <= 0:
+...         return []
+...     if n == 1:
+...         return [0]
+...     seq = [0, 1]
+...     while len(seq) < n:
+...         seq.append(seq[-1] + seq[-2])
+...     return seq
+...
+... # Programa principal
+... n = int(input("¿Cuántos términos de la secuencia de Fibonacci quieres ver?: "))
+...
+... serie = fibonacci(n)
+...
+... print(f"Los primeros {n} términos de Fibonacci son:")
+... print(serie)
+...
+¿Cuántos términos de la secuencia de Fibonacci quieres ver?: 30
+Los primeros 30 términos de Fibonacci son:
+[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229]
+>>>
